@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamHub — Spotify, Netflix & YouTube</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>🎬🎵 StreamHub</h1>
+      <p>Your all-in-one launchpad for Spotify, Netflix, and YouTube.</p>
+    </header>
+
+    <main class="grid">
+      <section class="card spotify">
+        <h2>Spotify</h2>
+        <p>Play music instantly with a featured playlist embed.</p>
+        <iframe
+          title="Spotify Playlist"
+          src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator"
+          loading="lazy"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        ></iframe>
+        <button class="open-btn" data-url="https://open.spotify.com" type="button" aria-label="Open Spotify in a new tab">
+          Open Spotify
+        </button>
+      </section>
+
+      <section class="card netflix">
+        <h2>Netflix</h2>
+        <p>Continue your favorite shows and movies.</p>
+        <div class="netflix-banner">N</div>
+        <button class="open-btn" data-url="https://www.netflix.com" type="button" aria-label="Open Netflix in a new tab">
+          Open Netflix
+        </button>
+      </section>
+
+      <section class="card youtube">
+        <h2>YouTube</h2>
+        <p>Watch trending videos from your dashboard.</p>
+        <iframe
+          title="YouTube Trending"
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <button class="open-btn" data-url="https://www.youtube.com" type="button" aria-label="Open YouTube in a new tab">
+          Open YouTube
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built as a simple unified media landing page.</p>
+    </footer>
+
+    <script>
+      document.querySelectorAll('.open-btn').forEach((button) => {
+        button.addEventListener('click', () => {
+          const url = button.dataset.url;
+          const opened = window.open(url, '_blank', 'noopener,noreferrer');
+
+          if (!opened) {
+            window.location.href = url;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f0f14;
+  --panel: #1a1b24;
+  --text: #f5f7ff;
+  --muted: #b6bdd6;
+  --spotify: #1db954;
+  --netflix: #e50914;
+  --youtube: #ff0000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top right, #24243a, var(--bg));
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.hero {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero p {
+  margin-top: 0.7rem;
+  color: var(--muted);
+}
+
+.grid {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding-bottom: 2rem;
+}
+
+.card {
+  background: linear-gradient(180deg, #1f2030, var(--panel));
+  border: 1px solid #2e3044;
+  border-radius: 16px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.spotify h2 {
+  color: var(--spotify);
+}
+
+.netflix h2 {
+  color: var(--netflix);
+}
+
+.youtube h2 {
+  color: var(--youtube);
+}
+
+iframe {
+  border: 0;
+  border-radius: 12px;
+  width: 100%;
+  min-height: 250px;
+  background: #0d0d0d;
+}
+
+.netflix-banner {
+  min-height: 250px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, #2b0004, #130103);
+  font-size: 7rem;
+  font-weight: 900;
+  color: var(--netflix);
+  letter-spacing: 0.5rem;
+}
+
+.open-btn {
+  margin-top: auto;
+  color: white;
+  font-size: 1rem;
+  background: #2d3148;
+  border: 1px solid #444b73;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.open-btn:hover {
+  filter: brightness(1.15);
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 0 1rem 2rem;
+}
